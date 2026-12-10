@@ -34,7 +34,7 @@ jobs:
       # 2: Call our custom `GitVersion action` to tag the repo
       - name: Tag with GitVersion
         id: gitversion
-        uses: michielvha/gitversion-tag-action@v7.0.9
+        uses: michielvha/gitversion-tag-action@v7.0.10
         with:
           configFilePath: gitversion.yml  # Path to your GitVersion config file
 
@@ -45,7 +45,7 @@ jobs:
       - name: Set up Go
         uses: actions/setup-go@v7
         with:
-          go-version: '1.27.4'  # Specify the Go version
+          go-version: '1.27.5'  # Specify the Go version
 
       # 4: Install Linter (golangci-lint)
       # https://github.com/golangci/golangci-lint-action
